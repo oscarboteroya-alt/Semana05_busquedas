@@ -32,7 +32,6 @@ public class Semana05_busquedas {
         busquedaBinaria(arr, valorExistente);
         busquedaBinaria(arr, valorNoExistente);
     }
-
     public static void busquedaLineal(int[] arr, int valor) {
         int comparaciones = 0;
         for (int i = 0; i < arr.length; i++) {
